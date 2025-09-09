@@ -1,0 +1,28 @@
+{
+  "name": "Alice and the Wonderland",
+  "timestamp": "20250909_065411",
+  "messages": [
+    {
+      "role": "user",
+      "content": "how did alice meet heater?"
+    },
+    {
+      "role": "assistant",
+      "content": "The context provided does not specify how Alice met Heater. Therefore, it is not possible to answer that question based on the given information.",
+      "sources": [
+        "data/books/alice_in_wonderland.md"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "who did alice meet?"
+    },
+    {
+      "role": "assistant",
+      "content": "Alice met the Cheshire Cat and the King.",
+      "sources": [
+        "data/books/alice_in_wonderland.md"
+      ]
+    }
+  ]
+}

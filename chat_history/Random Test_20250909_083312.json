@@ -1,0 +1,41 @@
+{
+  "name": "Random Test",
+  "timestamp": "20250909_083312",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is prompt engineering"
+    },
+    {
+      "role": "assistant",
+      "content": "Prompt engineering is the process of designing high-quality prompts that guide language models (LLMs) to produce accurate outputs. It involves experimenting with different prompts to find the most effective way to set up the LLM to predict the right sequence of tokens. Prompt engineering is considered a valuable skill as it can significantly enhance a model\u2019s capabilities more quickly and adaptably than other methods like fine-tuning.",
+      "sources": [
+        "data/pdfs/22365_3_Prompt Engineering_v7 (1).pdf",
+        "data/pdfs/Anthropic-enterprise-ebook-digital.pdf"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "What are the core principle of ayurveda?"
+    },
+    {
+      "role": "assistant",
+      "content": "The core principles of Ayurveda, based on the provided context, are centered around self-respect and the belief in one's potential to heal and be whole. The Ayurvedic route to great health involves two fundamental steps: \n\n1. Doing less; \n2. Being more. \n\nIt emphasizes a lifestyle approach where individuals are considered the most important element in following its principles, with physicians acting as guides.",
+      "sources": [
+        "data/manuals/Essential_Ayurveda.txt"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "What is AI "
+    },
+    {
+      "role": "assistant",
+      "content": "AI, or artificial intelligence, is the field of computer science dedicated to using computing technologies to perform cognitive functions typically associated with humans, such as learning and problem-solving.",
+      "sources": [
+        "data/pdfs/Anthropic-enterprise-ebook-digital.pdf",
+        "data/pdfs/writing-best-practices-rag.pdf"
+      ]
+    }
+  ]
+}
